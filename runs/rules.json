@@ -1,0 +1,38 @@
+{
+ "One rate for every group (Liu et al. 2025, 2502.16982)": {
+  "mean_cost": 0.0962,
+  "max_cost": 0.2421,
+  "cost_at_8192": 0.1179,
+  "outside_range": 0
+ },
+ "muP: embedding rate fixed in width (Yang et al. 2022, 2203.03466)": {
+  "mean_cost": 0.0836,
+  "max_cost": 0.2102,
+  "cost_at_8192": 0.1005,
+  "outside_range": 0
+ },
+ "Embedding/hidden ratio grows as sqrt(width) (Hayou and Liu 2025, 2506.15025)": {
+  "mean_cost": 0.0733,
+  "max_cost": 0.1547,
+  "cost_at_8192": 0.0976,
+  "outside_range": 4
+ },
+ "Per-row rate grows as 1/sqrt(row count) (Adagrad-style; Kunstner et al. 2024, 2402.19449)": {
+  "mean_cost": 0.0118,
+  "max_cost": 0.036,
+  "cost_at_8192": 0.0093,
+  "outside_range": 0
+ },
+ "Per-row rate grows as 1/row count (equal total movement; Yu et al. 2025, 2502.01637)": {
+  "mean_cost": 0.0128,
+  "max_cost": 0.0709,
+  "cost_at_8192": 0.0308,
+  "outside_range": 1
+ },
+ "This paper: rate grows as vocabulary^0.64, anchored at vocabulary 512": {
+  "mean_cost": 0.0106,
+  "max_cost": 0.0347,
+  "cost_at_8192": 0.0054,
+  "outside_range": 0
+ }
+}

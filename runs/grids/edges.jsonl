@@ -1,0 +1,4 @@
+{"tag": "C_d96_s100_v8192_e0.64", "args": {"layers": 2, "heads": 2, "seq": 64, "batch": 16, "lr": 0.01, "head_lr": 0.01, "sched": "wsd", "decay": 0.3, "eval_tokens": 32768, "d": 96, "steps": 100, "data": "fineweb_v8192", "emb_lr": 0.64}}
+{"tag": "C_d96_s100_v8192_e1.28", "args": {"layers": 2, "heads": 2, "seq": 64, "batch": 16, "lr": 0.01, "head_lr": 0.01, "sched": "wsd", "decay": 0.3, "eval_tokens": 32768, "d": 96, "steps": 100, "data": "fineweb_v8192", "emb_lr": 1.28}}
+{"tag": "B_d32_s300_v512_e0.005", "args": {"layers": 2, "heads": 2, "seq": 64, "batch": 16, "lr": 0.01, "head_lr": 0.01, "sched": "wsd", "decay": 0.3, "eval_tokens": 32768, "d": 32, "steps": 300, "data": "fineweb_v512", "emb_lr": 0.005}}
+{"tag": "B_d32_s300_v512_e0.0025", "args": {"layers": 2, "heads": 2, "seq": 64, "batch": 16, "lr": 0.01, "head_lr": 0.01, "sched": "wsd", "decay": 0.3, "eval_tokens": 32768, "d": 32, "steps": 300, "data": "fineweb_v512", "emb_lr": 0.0025}}

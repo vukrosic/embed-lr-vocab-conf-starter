@@ -1,0 +1,21 @@
+{
+ "knob": "emb_lr",
+ "value": "emb_lr",
+ "label": "embedding learning rate",
+ "baseline": "abs(value - 0.01) < 1e-12",
+ "baseline_label": "embedding rate = Muon rate (0.01)",
+ "rows": [
+  "runs/index_rows.jsonl",
+  "runs/new.jsonl"
+ ],
+ "fix": {
+  "head_lr": 0.01,
+  "layers": 2,
+  "batch": 16
+ },
+ "family_free": [],
+ "controls": [],
+ "min_values": 4,
+ "values": [],
+ "relative_to": "lr"
+}
